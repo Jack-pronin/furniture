@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Furniture</title>
+<script defer src="main.js"></script></head>
+<body>
+
+<header class="flex flex-col justify-between max-w-360 gap-3 p-7 mx-auto md:flex-row md:items-center lg:px-20">
+    <a href="#" class="w-60 leading-none">
+        <img class="" src="images/img.png" alt="Logo">
+    </a>
+    <div class="flex items-center gap-1 min-[375px]:gap-2">
+        <div class="flex gap-2 items-center">
+            <a href="#"
+               class="flex justify-center items-center w-8 h-8 rounded-full bg-(--color-header) text-white font-bold hover:bg-(--hover-link) hover:before:content-['1'] hover:*:hidden">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M16.6666 5L7.49998 14.1667L3.33331 10" stroke="#415BE7" stroke-width="2"
+                          stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </a>
+            <div class="text-base">Cart</div>
+        </div>
+        <div class="w-2 h-(--height-line) bg-(--color-header) md:w-12"></div>
+        <div class="flex gap-2 items-center">
+            <a href="#"
+               class="flex justify-center items-center w-8 h-8 rounded-full bg-(--color-header) text-white font-bold hover:bg-(--hover-link) hover:before:content-['2'] hover:*:hidden">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M16.6666 5L7.49998 14.1667L3.33331 10" stroke="#415BE7" stroke-width="2"
+                          stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </a>
+            <div class="text-base">Review</div>
+        </div>
+        <div class="w-2 h-(--height-line) bg-(--color-header) md:w-12"></div>
+        <div class="flex gap-2 items-center">
+            <a href="#"
+               class="flex justify-center items-center w-8 h-8 rounded-full text-white font-bold bg-(--hover-link)">3</a>
+            <div class="text-base">Checkout</div>
+        </div>
+    </div>
+</header>
+
+<main class="bg-(--main-color)">
+    <section class="flex flex-col gap-10 max-w-360 mx-auto px-5 pb-16 lg:px-20 xl:flex-row xl:justify-between">
+        <div class="flex flex-col gap-7 max-w-2xl">
+            <h2 class="mt-10 text-[32px] leading-10 font-bold">Checkout</h2>
+            <p class="text-xl leading-6 font-bold">Shipping Information</p>
+            <form class="flex flex-col gap-6 text-base font-medium">
+                <label class="">
+                    <span class="block mb-2 leading-5 after:content-['*'] after:ml-1.5 after:text-(--star-color)">Full name</span>
+                    <input class="w-full p-4 border border-(--color-header) rounded-lg leading-0 placeholder:font-normal placeholder:text-(--input-color)" type="text" name="name" placeholder="Enter full name">
+                </label>
+                <label class="">
+                    <span class="block mb-2 leading-5 after:content-['*'] after:ml-1.5 after:text-(--star-color)">Email address</span>
+                    <input class="w-full p-4 border border-(--color-header) rounded-lg leading-0 placeholder:font-normal placeholder:text-(--input-color)" type="email" name="email" placeholder="Enter email address">
+                </label>
+                <label class="">
+                    <span class="block mb-2 leading-5 after:content-['*'] after:ml-1.5 after:text-(--star-color)">Phone number</span>
+                    <input class="w-full p-4 border border-(--color-header) rounded-lg leading-0 placeholder:font-normal placeholder:text-(--input-color)" type="tel" name="phone" placeholder="Enter phone number">
+                </label>
+                <label class="">
+                    <span class="block mb-2 leading-5 after:content-['*'] after:ml-1.5 after:text-(--star-color)">Country</span>
+                    <input class="w-full p-4 border border-(--color-header) rounded-lg leading-0 placeholder:font-normal placeholder:text-(--input-color)" type="text" name="country" placeholder="Enter your country">
+                </label>
+                <div class="flex flex-col gap-5 md:flex-row">
+                    <label class="">
+                        <span class="block mb-2 leading-5">City</span>
+                        <input class="w-full p-4 border border-(--color-header) rounded-lg leading-0 placeholder:font-normal placeholder:text-(--input-color)" type="text" name="city" placeholder="Enter city">
+                    </label>
+                    <label class="">
+                        <span class="block mb-2 leading-5">State</span>
+                        <input class="w-full p-4 border border-(--color-header) rounded-lg leading-0 placeholder:font-normal placeholder:text-(--input-color)" type="text" name="state" placeholder="Enter state">
+                    </label>
+                    <label class="">
+                        <span class="block mb-2 leading-5">ZIP Code</span>
+                        <input class="w-full p-4 border border-(--color-header) rounded-lg leading-0 placeholder:font-normal placeholder:text-(--input-color)" type="tel" name="code" placeholder="Enter ZIP code">
+                    </label>
+                </div>
+            </form>
+        </div>
+        <div class="max-w-132 xl:w-132 xl:mb-5 xl:self-end">
+            <div class="mb-6 text-xl font-bold">Review your cart</div>
+            <div class="flex flex-col gap-10">
+                <div class="flex flex-col gap-6">
+                    <div class="flex gap-4">
+                        <div class="border border-neutral-300 rounded-lg overflow-hidden">
+                            <img src="images/sofa.png" alt="sofa">
+                        </div>
+                        <div class="flex flex-col justify-between text-base">
+                            <div>
+                                <p class="mb-2 font-medium leading-5">DuoComfort Sofa Premium</p>
+                                <p class="text-sm text-neutral-500 leading-4.5">1x</p>
+                            </div>
+                            <div class="font-bold leading-5">$20.00</div>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="border border-neutral-300 rounded-lg overflow-hidden">
+                            <img src="images/desk.png" alt="desk">
+                        </div>
+                        <div class="flex flex-col justify-between text-base">
+                            <div>
+                                <p class="mb-2 font-medium leading-5">IronOne Desk</p>
+                                <p class="text-sm text-neutral-500 leading-4.5">1x</p>
+                            </div>
+                            <div class="font-bold leading-5">$25.00</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex flex-col gap-4">
+                    <div class="flex justify-between items-center text-sm">
+                        <span class="text-neutral-600">Subtotal</span>
+                        <span class="font-bold">$45.00</span>
+                    </div>
+                    <div class="flex justify-between items-center text-sm">
+                        <span class="text-neutral-600">Shipping</span>
+                        <span class="font-bold">$5.00</span>
+                    </div>
+                    <div class="flex justify-between items-center text-sm">
+                        <span class="text-neutral-600">Discount</span>
+                        <span class="font-bold">-$10.00</span>
+                    </div>
+                    <div class="flex justify-between items-center text-base font-bold">
+                        <span>Total</span>
+                        <span>$40.00</span>
+                    </div>
+                </div>
+                <button class="w-full py-4 rounded-lg bg-(--hover-link) text-center text-base text-white font-bold leading-5 hover:cursor-pointer hover:bg-(--btn-hover-color)" type="submit">Pay Now</button>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="p-9">
+    <div class="text-center text-xs text-neutral-500">© 2025 Furniture, Inc. All Rights Reserved</div>
+</footer>
+
+</body>
+</html>

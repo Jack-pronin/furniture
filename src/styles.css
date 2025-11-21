@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+    --height-line: 1px;
+    --color-header: #DBDDE3;
+    --hover-link: #415BE7;
+    --main-color: #f9f9fb;
+    --btn-hover-color: #2f45b9;
+    --input-color: #818EA1;
+    --star-color: #E23710;
+}
